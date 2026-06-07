@@ -1,0 +1,90 @@
+{% extends "layout.html" %}
+{% block title %}{{ title }}{% endblock %}
+{% block content %}
+<div class="container my-4" style="max-width: 900px; margin: 0 auto;">
+  <div class="card shadow-sm border-0 p-4 bg-light">
+    <div class="row">
+
+      <!-- Vänsterkolumn - Formulär -->
+      <div class="col-md-6">
+        <form action="el_api" method="post">
+
+          <div class="mb-3" style="max-width: 250px;">
+            <label for="year" class="form-label">År</label>
+            <input
+              type="text"
+              class="form-control"
+              id="year"
+              name="year"
+              placeholder="T.ex. 2025"
+            >
+          </div>
+
+          <div class="mb-3" style="max-width: 250px;">
+            <label for="month" class="form-label">Månad</label>
+            <input
+              type="text"
+              class="form-control"
+              id="month"
+              name="month"
+              placeholder="T.ex. 01"
+            >
+          </div>
+
+          <div class="mb-3" style="max-width: 250px;">
+            <label for="day" class="form-label">Dag</label>
+            <input
+              type="text"
+              class="form-control"
+              id="day"
+              name="day"
+              placeholder="T.ex. 01"
+            >
+          </div>
+
+          <div class="mb-3" style="max-width: 250px;">
+            <label for="price" class="form-label">Prisklass</label>
+            <input
+              type="text"
+              class="form-control"
+              id="price"
+              name="price"
+              placeholder="T.ex. SE1"
+            >
+          </div>
+
+          <button type="submit" class="btn btn-primary">Hämta</button>
+        </form>
+      </div>
+
+      <!-- Högerkolumn - Elområden -->
+      <div class="col-md-6 d-flex align-items-center">
+        <div class="card border-0 bg-white shadow-sm p-3 w-100">
+          <h5 class="mb-3 text-center">Elområden i Sverige</h5>
+
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item">
+              <strong>SE1 - Luleå</strong><br>
+              Norrbotten och norra Västerbotten
+            </li>
+            <li class="list-group-item">
+              <strong>SE2 - Sundsvall</strong><br>
+              Södra Västerbotten, Jämtland, Västernorrland
+            </li>
+            <li class="list-group-item">
+              <strong>SE3 - Stockholm</strong><br>
+              Gävleborg, Dalarna, Uppsala, Västmanland, Örebro, Södermanland, Värmland,
+              Halland, Östergötland, Västra Götaland, Stockholm
+            </li>
+            <li class="list-group-item">
+              <strong>SE4 - Malmö</strong><br>
+              Skåne, Blekinge, Kronoberg, Kalmar, Gotland
+            </li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+{% endblock %}

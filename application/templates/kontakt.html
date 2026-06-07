@@ -1,0 +1,36 @@
+{% extends "layout.html" %}
+{% block title %}{{ title }}{% endblock %}
+{% block content %}
+<div class="container">
+  <div class="row">
+    <div class="col">
+      <section class="container my-4">
+        <div class="card shadow-sm border-0 p-4 bg-light">
+          <div class="mb-3">
+            <form action="api" method="post">
+
+              <div class="mb-3" style="max-width: 250px;">
+                <label for="name" class="form-label">Namn</label>
+                <input type="text" class="form-control" id="name" placeholder="Ditt namn">
+              </div>
+
+              <div class="mb-3" style="max-width: 250px;">
+                <label for="email" class="form-label">E-post</label>
+                <input type="email" class="form-control" id="email" placeholder="namn@exempel.se">
+              </div>
+
+              <div class="mb-3" style="max-width: 450px;">
+                <label for="message" class="form-label">Meddelande</label>
+                <textarea class="form-control" id="message" rows="7" placeholder="Skriv ditt meddelande här..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Skicka</button>
+
+            </form>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</div>
+{% endblock %}
